@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timetable with Rowspan and Colspan</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 20px auto;
+        }
+        th, td {
+            border: 2px solid #000;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        td {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align:center;">College Timetable</h1>
+
+    <table>
+        <tr>
+            <th>Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+        </tr>
+        <tr>
+            <td>9:00 - 10:00</td>
+            <td rowspan="2">Mathematics</td>
+            <td>Physics</td>
+            <td>English</td>
+            <td rowspan="3">Computer Science</td>
+            <td>Biology</td>
+        </tr>
+        <tr>
+            <td>10:00 - 11:00</td>
+            <td>Chemistry</td>
+            <td>History</td>
+            <td>Physics Lab</td>
+        </tr>
+        <tr>
+            <td>11:00 - 12:00</td>
+            <td>English</td>
+            <td colspan="2">Physical Education</td>
+            <td>Mathematics Lab</td>
+        </tr>
+        <tr>
+            <td>12:00 - 1:00</td>
+            <td>Lunch Break</td>
+            <td>Lunch Break</td>
+            <td>Lunch Break</td>
+            <td>Lunch Break</td>
+            <td>Lunch Break</td>
+        </tr>
+        <tr>
+            <td>1:00 - 2:00</td>
+            <td>Biology</td>
+            <td>Mathematics</td>
+            <td>Physics</td>
+            <td>English</td>
+            <td>Chemistry</td>
+        </tr>
+        <tr>
+            <td>2:00 - 3:00</td>
+            <td>Chemistry Lab</td>
+            <td>Computer Science</td>
+            <td>History</td>
+            <td>Mathematics</td>
+            <td>Computer Science Lab</td>
+        </tr>
+    </table>
+
+</body>
+</html>
